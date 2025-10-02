@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AOS Animation Fixed</title>
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #e8e5dd;
+            font-family: sans-serif;
+            text-align: center;
+        }
+        .title {
+            color: navy;
+            margin: 40px;
+        }
+       
+        img {
+            max-width: 80%;
+            height: auto;
+            border-radius: 10px;
+            margin-bottom: 100vh; 
+        }
+        
+    </style>
+</head>
+<body>
+
+    <div class="spacer-top">
+        <h2 style="color: #555;">Scroll!</h2>
+    </div>
+
+    <h1 class="title">The Surprise Within</h1>
+
+    <img src="1.jpg" alt="First image with a fade up effect" data-aos="fade-up">
+
+    <img src="2.jpg" alt="Second image with a fade down effect" data-aos="fade-down">
+
+    <img src="3.jpg" alt="Third image with a fade right effect" data-aos="fade-right">
+
+    <img src="4.jpg" alt="Fourth image with a fade left effect" data-aos="fade-left">
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+         AOS.init({
+            duration: 1000 
+         });
+    </script>
+
+</body>
+</html>
